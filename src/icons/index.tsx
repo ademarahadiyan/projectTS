@@ -11,6 +11,8 @@ import ArrowDownIcon from "./arrow-down.svg";
 import FolderIcon from "./folder.svg";
 import VideoIcon from "./videos.svg";
 import AudioIcon from "./audio.svg";
+import ImageIcon from "./image.svg";
+import LinkIcon from "./link.svg";
 import GridIcon from "./grid.svg";
 import FileIcon from "./file.svg";
 import DownloadIcon from "./download.svg";
@@ -53,6 +55,8 @@ import MoreDotIcon from "./more-dot.svg";
 import BellIcon from "./bell.svg";
 
 export {
+  ImageIcon,
+  LinkIcon,
   DownloadIcon,
   BellIcon,
   MoreDotIcon,

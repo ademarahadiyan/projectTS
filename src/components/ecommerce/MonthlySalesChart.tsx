@@ -91,12 +91,12 @@ export default function MonthlySalesChart() {
       },
     },
   };
-  const series = [
+  const [series, setSeries] = useState([
     {
-      name: "Sales",
+      name: "Fake",
       data: [168, 385, 201, 298, 187, 195, 291, 110, 215, 390, 280, 112],
     },
-  ];
+  ]);
   const [isOpen, setIsOpen] = useState(false);
 
   function toggleDropdown() {
@@ -111,8 +111,13 @@ export default function MonthlySalesChart() {
     <div className="overflow-hidden rounded-2xl border border-gray-200 bg-white px-5 pt-5 dark:border-gray-800 dark:bg-white/[0.03] sm:px-6 sm:pt-6">
       <div className="flex items-center justify-between">
         <h3 className="text-lg font-semibold text-gray-800 dark:text-white/90">
-          Monthly Sales
+          Audio Analyzer
         </h3>
+        <div className="relative inline-block">
+          <button onClick={() => setSeries([{ name: "Fake", data: [168, 385, 201, 298, 187, 195, 291, 110, 215, 390, 280, 112] }])} className="dropdown-toggle bg-blue-500 text-white px-3 py-1 rounded hover:bg-blue-600">
+            Show Fake
+          </button>
+        </div>
 
         <div className="relative inline-block">
           <button onClick={toggleDropdown} className="dropdown-toggle">

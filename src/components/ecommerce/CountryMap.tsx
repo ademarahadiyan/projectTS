@@ -1,5 +1,4 @@
 import React from "react";
-// import { VectorMap } from "@react-jvectormap/core";
 import { worldMill } from "@react-jvectormap/world";
 import dynamic from "next/dynamic";
 
@@ -41,41 +40,31 @@ const CountryMap: React.FC<CountryMapProps> = ({ mapColor }) => {
         {
           initial: {
             fill: "#465FFF",
-            r: 4, // Custom radius for markers
-          }, // Type assertion to bypass strict CSS property checks
+            r: 5, // Radius untuk markers
+          },
         } as MarkerStyle
       }
       markersSelectable={true}
       markers={
         [
           {
-            latLng: [37.2580397, -104.657039],
-            name: "United States",
+            latLng: [56.130366, -106.346771], // Ottawa, Kanada
+            name: "Canada",
             style: {
-              fill: "#465FFF",
+              fill: "#465FFF", // Biru untuk Kanada
               borderWidth: 1,
               borderColor: "white",
               stroke: "#383f47",
             },
           },
           {
-            latLng: [20.7504374, 73.7276105],
-            name: "India",
-            style: { fill: "#465FFF", borderWidth: 1, borderColor: "white" },
-          },
-          {
-            latLng: [53.613, -11.6368],
-            name: "United Kingdom",
-            style: { fill: "#465FFF", borderWidth: 1, borderColor: "white" },
-          },
-          {
-            latLng: [-25.0304388, 115.2092761],
-            name: "Sweden",
+            latLng: [55.755826, 37.617300], // Moscow, Rusia
+            name: "Russia",
             style: {
-              fill: "#465FFF",
+              fill: "#465FFF", // Biru untuk Rusia
               borderWidth: 1,
               borderColor: "white",
-              strokeOpacity: 0,
+              stroke: "#383f47",
             },
           },
         ] as Marker[]
@@ -87,7 +76,7 @@ const CountryMap: React.FC<CountryMapProps> = ({ mapColor }) => {
       zoomStep={1.5}
       regionStyle={{
         initial: {
-          fill: mapColor || "#D0D5DD",
+          fill: mapColor || "#D0D5DD", // Semua negara warna default
           fillOpacity: 1,
           fontFamily: "Outfit",
           stroke: "none",
@@ -112,9 +101,6 @@ const CountryMap: React.FC<CountryMapProps> = ({ mapColor }) => {
           fontSize: "13px",
           stroke: "none",
         },
-        hover: {},
-        selected: {},
-        selectedHover: {},
       }}
     />
   );
